@@ -1,0 +1,31 @@
+.users-page {
+    display: flex;
+    flex-direction: column;
+    padding: 0 30px;
+    gap: 15px;
+    background-color: #f8f8f8;
+}
+
+.users-page__title {
+    text-align: center;
+}
+
+.users-page__input {
+    margin-left: 520px;
+    padding: 10px 12px;
+    font-size: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    width: 240px;
+}
+
+.users-page__list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.users-page__message {
+    margin: 0;
+    font-size: 16px;
+}
